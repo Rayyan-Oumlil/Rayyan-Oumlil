@@ -10,19 +10,19 @@ I build AI governance tooling and market/risk software. Graduating from Universi
 
 | | Project | What it is |
 |---|---|---|
-| 🛡️ | [**OpenProxyAI**](https://github.com/Rayyan-Oumlil/OpenProxyAI) | Open-source LLM gateway for organizations that must prove what their AI did: data-class routing, policy, budgets, audit trail, MCP tool control. `Python` `FastAPI` `React` |
+| 🛡️ | [**OpenProxyAI**](https://github.com/Rayyan-Oumlil/openproxyai) | Open-source LLM gateway for organizations that must prove what their AI did: data-class routing, policy, budgets, audit trail, MCP tool control. `Python` `FastAPI` `React` |
 | 🖌️ | [**Keepup**](https://github.com/Rayyan-Oumlil/keepup) | Describe a screen by typing or talking, watch it draw live, click what to change, export React with Tailwind. Runs locally. `TypeScript` `Next.js` |
-| 🍽️ | [**Quintette**](https://github.com/Rayyan-Oumlil/Quintette) | App that seats university students around one table: small groups, a public place, weekly matching, in French and English. Built and tested, not launched yet. `Flutter` `Supabase` `PostgreSQL` |
-| 📈 | [**RiskEngine-CPP**](https://github.com/Rayyan-Oumlil/RiskEngine-CPP) | C++20 options pricing and risk engine: Black-Scholes, trees, Monte Carlo, Heston/Merton, VaR/ES, cross-checked in a reproducible 15-figure report. `C++20` |
-| 💹 | [**Next Smart Finance Hub**](https://github.com/Rayyan-Oumlil/Datathon2026-Next-Smart-Finance-Hub) | PolyFinances Datathon 2026 team project: portfolio X-ray, live agent streaming, bilingual voice assistant. `TypeScript` |
-| ⚖️ | [**ReguAI**](https://github.com/Rayyan-Oumlil/ReguAI) | Regulatory intelligence assistant (AWS Bedrock + LegalBERT) assessing how regulations affect S&P 500 portfolios. |
-| 🤖 | [**CustoFlow**](https://github.com/Rayyan-Oumlil/CustoFlow) | Multi-agent customer support system built with Google ADK and Gemini 2.5 Flash Lite; Kaggle capstone, automates 80%+ of queries in under 10 seconds. `Python` |
-| 🏗️ | [**MaVille**](https://github.com/Rayyan-Oumlil/MaVille-ift2255) | Roadwork management platform. `Spring Boot` `Next.js` `PostgreSQL` |
+| 🍽️ | [**Quintette**](https://github.com/Rayyan-Oumlil/quintette) | App that seats university students around one table: small groups, a public place, weekly matching, in French and English. Built and tested, not launched yet. `Flutter` `Supabase` `PostgreSQL` |
+| 📈 | [**RiskEngine-CPP**](https://github.com/Rayyan-Oumlil/risk-engine-cpp) | C++20 options pricing and risk engine: Black-Scholes, trees, Monte Carlo, Heston/Merton, VaR/ES, cross-checked in a reproducible 15-figure report. `C++20` |
+| 💹 | [**Next Smart Finance Hub**](https://github.com/Rayyan-Oumlil/datathon2026-smart-finance-hub) | PolyFinances Datathon 2026 team project: portfolio X-ray, live agent streaming, bilingual voice assistant. `TypeScript` |
+| ⚖️ | [**ReguAI**](https://github.com/Rayyan-Oumlil/reguai) | Regulatory intelligence assistant (AWS Bedrock + LegalBERT) assessing how regulations affect S&P 500 portfolios. |
+| 🤖 | [**CustoFlow**](https://github.com/Rayyan-Oumlil/custoflow) | Multi-agent customer support system built with Google ADK and Gemini 2.5 Flash Lite; Kaggle capstone, automates 80%+ of queries in under 10 seconds. `Python` |
+| 🏗️ | [**MaVille**](https://github.com/Rayyan-Oumlil/ift2255-maville) | Roadwork management platform. `Spring Boot` `Next.js` `PostgreSQL` |
 
 ## Recognition
 
-- 🥉 **3rd place**, Hackathon en Santé Numérique 2025: [CareCircle](https://github.com/Rayyan-Oumlil/CareCircle), a multi-agent system for mental-health first-line workers.
-- 🛍️ **Wayfair AI Automation Externship**: [three AI agents behind a market-intelligence dashboard](https://github.com/Rayyan-Oumlil/WayfairExternship).
+- 🥉 **3rd place**, Hackathon en Santé Numérique 2025: [CareCircle](https://github.com/Rayyan-Oumlil/carecircle), a multi-agent system for mental-health first-line workers.
+- 🛍️ **Wayfair AI Automation Externship**: [three AI agents behind a market-intelligence dashboard](https://github.com/Rayyan-Oumlil/wayfair-externship).
 - 🏦 **PolyFinances Datathon 2026**.
 - 🤝 Listed in open-source curated lists for LLM governance and MCP gateways ([tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps), [awesome-ai-governance](https://github.com/agentrust-io/awesome-ai-governance)).
 
