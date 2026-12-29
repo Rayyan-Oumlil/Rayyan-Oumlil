@@ -1,37 +1,32 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0f2027,50:203a43,100:2c5364&text=Rayyan%20Oumlil&fontColor=ffffff&fontSize=44&fontAlignY=38" width="100%" alt="Rayyan Oumlil" />
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Rayyan Oumlil. I build the controls around AI and the math behind risk. Computer science at Université de Montréal, graduating April 2027. 3rd place, MILA health hackathon."></picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1400&color=2C5364&center=true&vCenter=true&width=560&lines=Computer+science+%40+Universit%C3%A9+de+Montr%C3%A9al;LLM+gateways+and+AI+governance;Options+pricing+and+risk+engines;Multi-agent+systems+with+real+tools" alt="Typing animation" />
+  <a href="https://rayyanoumlil.com"><b>rayyanoumlil.com</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rayyan-oumlil/"><b>LinkedIn</b></a>
 </p>
 
-I build AI governance tooling and market/risk software. Graduating from Université de Montréal in April 2027.
+<a href="https://openproxyai.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/flagship-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/flagship-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/flagship-dark.svg"><img src="assets/flagship-light.svg" width="100%" alt="OpenProxyAI. An LLM gateway for organizations that must prove what their AI did."></picture></a>
 
-## Featured work
+<p align="center">
+  <a href="https://openproxyai.com">openproxyai.com</a> &nbsp;·&nbsp; <a href="https://github.com/Rayyan-Oumlil/openproxyai">code</a> &nbsp;·&nbsp; listed in <a href="https://github.com/tensorchord/Awesome-LLMOps">Awesome-LLMOps</a> and <a href="https://github.com/agentrust-io/awesome-ai-governance">awesome-ai-governance</a>
+</p>
 
-| | Project | What it is |
-|---|---|---|
-| 🛡️ | [**OpenProxyAI**](https://github.com/Rayyan-Oumlil/openproxyai) | Open-source LLM gateway for organizations that must prove what their AI did: data-class routing, policy, budgets, audit trail, MCP tool control. `Python` `FastAPI` `React` |
-| 🖌️ | [**Keepup**](https://github.com/Rayyan-Oumlil/keepup) | Describe a screen by typing or talking, watch it draw live, click what to change, export React with Tailwind. Runs locally. `TypeScript` `Next.js` |
-| 🍽️ | [**Quintette**](https://github.com/Rayyan-Oumlil/quintette) | App that seats university students around one table: small groups, a public place, weekly matching, in French and English. Built and tested, not launched yet. `Flutter` `Supabase` `PostgreSQL` |
-| 📈 | [**RiskEngine-CPP**](https://github.com/Rayyan-Oumlil/risk-engine-cpp) | C++20 options pricing and risk engine: Black-Scholes, trees, Monte Carlo, Heston/Merton, VaR/ES, cross-checked in a reproducible 15-figure report. `C++20` |
-| 💹 | [**Next Smart Finance Hub**](https://github.com/Rayyan-Oumlil/datathon2026-smart-finance-hub) | PolyFinances Datathon 2026 team project: portfolio X-ray, live agent streaming, bilingual voice assistant. `TypeScript` |
-| ⚖️ | [**ReguAI**](https://github.com/Rayyan-Oumlil/reguai) | Regulatory intelligence assistant (AWS Bedrock + LegalBERT) assessing how regulations affect S&P 500 portfolios. |
-| 🤖 | [**CustoFlow**](https://github.com/Rayyan-Oumlil/custoflow) | Multi-agent customer support system built with Google ADK and Gemini 2.5 Flash Lite; Kaggle capstone, automates 80%+ of queries in under 10 seconds. `Python` |
-| 🏗️ | [**MaVille**](https://github.com/Rayyan-Oumlil/ift2255-maville) | Roadwork management platform. `Spring Boot` `Next.js` `PostgreSQL` |
+<p align="center">
+<a href="https://risk.rayyanoumlil.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/risk-dark.svg"><img src="assets/risk-light.svg" width="270" alt="RiskEngine-CPP: Options pricing and risk, and where the models disagree."></picture></a>
+<a href="https://finance.rayyanoumlil.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/finance-dark.svg"><img src="assets/finance-light.svg" width="270" alt="Finance Hub: AI investing assistant that shows its sources. Datathon team."></picture></a>
+<a href="https://keepup.rayyanoumlil.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/keepup-dark.svg"><img src="assets/keepup-light.svg" width="270" alt="Keepup: Say a screen, watch it draw, take the React code."></picture></a>
+</p>
 
-## Recognition
+<p align="center"><sub>Each card opens the live demo. Code: <a href="https://github.com/Rayyan-Oumlil/risk-engine-cpp">RiskEngine-CPP</a> · <a href="https://github.com/Rayyan-Oumlil/datathon2026-smart-finance-hub">Finance Hub</a> · <a href="https://github.com/Rayyan-Oumlil/keepup">Keepup</a></sub></p>
 
-- 🥉 **3rd place**, Hackathon en Santé Numérique 2025: [CareCircle](https://github.com/Rayyan-Oumlil/carecircle), a multi-agent system for mental-health first-line workers.
-- 🛍️ **Wayfair AI Automation Externship**: [three AI agents behind a market-intelligence dashboard](https://github.com/Rayyan-Oumlil/wayfair-externship).
-- 🏦 **PolyFinances Datathon 2026**.
-- 🤝 Listed in open-source curated lists for LLM governance and MCP gateways ([tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps), [awesome-ai-governance](https://github.com/agentrust-io/awesome-ai-governance)).
+### Also
 
-## Stack
+- [**agent-jit**](https://github.com/Rayyan-Oumlil/agent-jit): compiles an agent's repeated tool calls into guarded Python. [On PyPI](https://pypi.org/project/agent-jit-runtime/).
+- [**Quintette**](https://quintette.rayyanoumlil.com): an app that seats university students around one table.
+- [**CareCircle**](https://github.com/Rayyan-Oumlil/carecircle): multi-agent mental-health support, 3rd place at Hackathon en Santé Numérique 2025.
+- [**Wayfair externship**](https://github.com/Rayyan-Oumlil/wayfair-externship): three AI agents behind a market-intelligence dashboard.
+
+### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,java,spring,go,postgres,docker,aws,github,githubactions&perline=12" alt="Python, C++, TypeScript, React, Java, Spring, Go, PostgreSQL, Docker, AWS, GitHub, GitHub Actions" />
+  <img src="assets/stack.svg" alt="Python, C++, TypeScript, React, Java, Spring, Go, PostgreSQL, Docker, AWS, GitHub, GitHub Actions">
 </p>
-
-## Contact
-
-<a href="https://www.linkedin.com/in/rayyan-oumlil/"><img src="https://img.shields.io/badge/LinkedIn-Rayyan%20Oumlil-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
